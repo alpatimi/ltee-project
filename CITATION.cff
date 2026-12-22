@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "LTEE variant calling"
+abstract: "Variant calling on LTEE E. coli samples"
+type: software
+authors:
+  - given-names: "Timi"
+    family-names: "Husnul"
+    email: "husnullkhawatimii@gmail.com"
+repository-code: "https://github.com/alpa-timi/ltee-project"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-22"
