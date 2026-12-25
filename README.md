@@ -2,7 +2,7 @@
 
 Variant calling on LTEE E. coli samples
 
-Author: Timi Husnul
+Author: Timi
 
 ## Reproduce the results
 
